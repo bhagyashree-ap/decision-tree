@@ -1,0 +1,1 @@
+This NYU commute decision tree predicts whether a route should be taken by Walk, Subway or Shuttle using route details, NYC weather and rush hour timing. Its decisions are driven mostly by distance, with rain and rush hour adding additional influence.
